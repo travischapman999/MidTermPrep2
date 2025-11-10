@@ -1,0 +1,14 @@
+C:\Users\travis.chapman\cs1400\MidTermPrep2\bin\Debug\net9.0\MidTermPrep2.exe
+C:\Users\travis.chapman\cs1400\MidTermPrep2\bin\Debug\net9.0\MidTermPrep2.deps.json
+C:\Users\travis.chapman\cs1400\MidTermPrep2\bin\Debug\net9.0\MidTermPrep2.runtimeconfig.json
+C:\Users\travis.chapman\cs1400\MidTermPrep2\bin\Debug\net9.0\MidTermPrep2.dll
+C:\Users\travis.chapman\cs1400\MidTermPrep2\bin\Debug\net9.0\MidTermPrep2.pdb
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.AssemblyInfoInputs.cache
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.AssemblyInfo.cs
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.csproj.CoreCompileInputs.cache
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.dll
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\refint\MidTermPrep2.dll
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.pdb
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\MidTermPrep2.genruntimeconfig.cache
+C:\Users\travis.chapman\cs1400\MidTermPrep2\obj\Debug\net9.0\ref\MidTermPrep2.dll
